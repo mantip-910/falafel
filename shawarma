@@ -1,0 +1,5 @@
+name = "MUHAMMAD AIMAN BIN ABDUL LATIFF"
+age = 25
+hobby = "Reading"
+
+print("Hello World! My name is {name}. I am {age} years old. My hobby is {hobby}. Nice to know you all!")
